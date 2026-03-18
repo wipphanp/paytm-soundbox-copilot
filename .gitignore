@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Audio Temp
+temp_audio/
+temp_query.wav
+uploaded_query.wav
+response.mp3
+*.wav
+*.mp3
+
+# IDE
+.vscode/
+.idea/
+.trae/
